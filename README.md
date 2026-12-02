@@ -63,19 +63,17 @@
 
 | 方案 | 价格 | 额度与权益 |
 | --- | --- | --- |
-| **免费体验** | `¥0` | 每日 **30 格**全新 AI 识别（约 1.5 话），首日首次使用额外加赠 **+30 格**（首日共 **60 格** ≈ 3 话）；免登录即用 |
-| **7 天畅看卡（推荐）** | **¥6.9** / 7 天 | 7 天内全站生肉无限翻译、4× 并发预取；爱发电微信 / 支付宝扫码付完自动轮询秒激活 |
-| **Pro 月卡** | **¥19** / 30 天（海外 **$4.9**/月） | 30 天无限畅读、跨设备账号同步（Google / LINUX DO）与优先调度通道 |
+| **免费体验** | `¥0` | 每日 **30 格**免费 AI 识别（约 1.5 话），首日首次使用额外加赠 **+30 格**（首日共 **60 格** ≈ 3 话）；免登录即用 |
+| **7 天畅看卡（推荐）** | **¥6.9** / 7 天 | 7 天内全站生肉畅看、4× 并发预取；爱发电微信 / 支付宝扫码付完自动轮询秒激活 |
+| **Pro 月卡** | **¥19** / 30 天（海外 **$4.9**/月） | 30 天高额畅读、跨设备账号同步（Google / LINUX DO）与优先调度通道 |
 
-- **缓存 0 消耗承诺**：无论是你看过的**本地 IndexedDB 缓存**，还是其他漫迷已经翻好的**云端共享缓存**，命中时一律 **0 消耗（不扣每日额度，即使剩余 0 格也可秒开）**。
-- **拦截保护**：极少数被 AI 安全策略跳过的画面直接标为未处理，**同样不扣额度、不写脏缓存**。
+- **拦截保护**：极少数被 AI 安全策略跳过的画面直接标为未处理，**不扣额度**。
 
 ---
 
 ## 隐私
 
-- 未命中缓存时，扩展仅对当前漫画长图做分段压缩并加密发送至后端（`https://mangainlay-api.guuguo.top`），交由 Gemini Vision 识别气泡 `box_2d` 与译文 JSON；**涂白与嵌字渲染全部在你的浏览器本地完成，不读取其他非漫画标签页**。
-- 云端共享缓存仅以图片哈希保存识别出的坐标与译文 JSON，用于二次访问秒开，**不长期留存原始漫画图片**。
+- 仅当您主动触发翻译时，扩展才对当前漫画长图做分段压缩并加密发送至后端（`https://mangainlay-api.guuguo.top`），交由视觉模型识别气泡 `box_2d` 与译文 JSON；**涂白与嵌字渲染全部在你的浏览器本地完成，不读取其他非漫画标签页，也不长期留存原始漫画图片**。
 - 完整说明见 [隐私政策](https://mangainlay-api.guuguo.top/privacy)。
 
 ---
@@ -101,6 +99,6 @@ cd backend && npm test
 
 - **Install**: [Chrome Web Store (v0.1.4)](https://chromewebstore.google.com/detail/jchdohdejkkonpocnjipingjgagfeibn) · [Edge Add-ons (v0.1.4)](https://microsoftedge.microsoft.com/addons/detail/iioeeclifijdikhefbihncbdngmlkmci) · [Homepage](https://hub.guuguo.top/mangainlay)
 - **Android App (v0.1.1)**: [Direct APK Download](https://hub.guuguo.top/downloads/MangaInlay-Android-v0.1.1.apk) · [GitHub Releases](https://github.com/guuguo/MangaInlay/releases/tag/android-v0.1.1) · [itch.io](https://guuguo.itch.io/mangainlay-android)
-- **Free Quota & Caching**: Free users get **30 uncached slices/day** (~1.5 chapters) plus a **+30 Day-1 welcome bonus** (60 slices on Day 1). **Both local IndexedDB cache and shared cloud cache hits deduct 0 quota**, and safety-blocked panels never deduct quota.
+- **Free Quota**: Free users get **30 slices/day** (~1.5 chapters) plus a **+30 Day-1 welcome bonus** (60 slices on Day 1), with 2-screen lookahead prefetching; safety-blocked panels never deduct quota.
 - **Passes**: ¥6.9 / 7 days, ¥19 / 30 days, or $4.9 / month globally.
 - **Self-Hosting**: See `backend/` for the lightweight Google Cloud Run + Gemini Vision JSON service (`cd backend && npm test`).
