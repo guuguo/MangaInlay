@@ -63,9 +63,9 @@
 
 | 方案 | 价格 | 额度与权益 |
 | --- | --- | --- |
-| **免费体验** | `¥0` | 每日 **10 格**免费 AI 识别，首日首次使用额外加赠 **+15 格**（首日共 **25 格**）；免登录即用，邀请好友双方可再领 +50 / +20 格 |
-| **轻量用量包** | **¥9.9** / 300 格 | 永久有效、无到期焦虑，按实际调用格数扣减；支付宝直连 / 爱发电微信扫码自动激活 |
-| **主力追漫包（推荐）** | **¥29.9** / 1000 格 | 永久有效、跨设备账号同步（Google / LINUX DO），囤着慢慢看（另有 ¥79 / 3000 格囤货包；海外 **$4.9** / 500 格） |
+| **免费体验** | `¥0` | 每日 **30 格**免费 AI 识别，首日首次使用额外加赠 **+30 格**（首日共 **60 格**）；免登录即用，邀请好友双方可再领 +50 / +20 格 |
+| **轻量用量包** | **¥9.9** / 650 格 | 永久有效、约 32 话入门首充，按实际调用格数扣减；支付宝直连 / 爱发电微信扫码自动激活 |
+| **主力追漫包（推荐）** | **¥29.9** / 2000 格 | 永久有效、约 100 话主力追漫、跨设备账号同步（Google / LINUX DO）（另有 ¥79 / 5500 格囤货包；海外 **$4.9** / 2000 格） |
 
 - **拦截保护**：极少数被 AI 安全策略跳过的画面直接标为未处理，**不扣额度**。
 
@@ -99,6 +99,6 @@ cd backend && npm test
 
 - **Install**: [Chrome Web Store (v0.1.4)](https://chromewebstore.google.com/detail/jchdohdejkkonpocnjipingjgagfeibn) · [Edge Add-ons (v0.1.4)](https://microsoftedge.microsoft.com/addons/detail/iioeeclifijdikhefbihncbdngmlkmci) · [Homepage](https://hub.guuguo.top/mangainlay)
 - **Android App (v0.1.1)**: [Direct APK Download](https://hub.guuguo.top/downloads/MangaInlay-Android-v0.1.1.apk) · [GitHub Releases](https://github.com/guuguo/MangaInlay/releases/tag/android-v0.1.1) · [itch.io](https://guuguo.itch.io/mangainlay-android)
-- **Free Quota**: Free users get **10 slices/day** (~1.5 chapters) plus a **+15 Day-1 welcome bonus** (25 slices on Day 1), with 2-screen lookahead prefetching; safety-blocked panels never deduct quota.
-- **Passes**: undefined / 7 days, undefined / 30 days, or undefined / month globally.
+- **Free Quota**: Free users get **30 slices/day** (~1.5 chapters) plus a **+30 Day-1 welcome bonus** (60 slices on Day 1), with 2-screen lookahead prefetching; safety-blocked panels never deduct quota.
+- **Credit Packs (Never Expire)**: ¥9.9 / 650 slices, ¥29.9 / 2000 slices, ¥79 / 5500 slices (CN), or $4.9 / 2000 slices globally.
 - **Self-Hosting**: See `backend/` for the lightweight Google Cloud Run + Gemini Vision JSON service (`cd backend && npm test`).
