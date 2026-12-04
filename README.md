@@ -10,10 +10,10 @@
 
 **生肉漫画与条漫实时原位气泡嵌字翻译浏览器插件 — 不贴白膏药，译文直接嵌进原本的气泡里**
 
-[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-v0.1.4-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/jchdohdejkkonpocnjipingjgagfeibn)
-[![Edge Add-ons](https://img.shields.io/badge/Edge%20Add--ons-v0.1.4-0078d4?style=flat-square&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/iioeeclifijdikhefbihncbdngmlkmci)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-v0.1.6-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/jchdohdejkkonpocnjipingjgagfeibn)
+[![Edge Add-ons](https://img.shields.io/badge/Edge%20Add--ons-v0.1.6-0078d4?style=flat-square&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/iioeeclifijdikhefbihncbdngmlkmci)
 [![Official Website](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-hub.guuguo.top-e5432d?style=flat-square)](https://hub.guuguo.top/mangainlay)
-[![Store Release](https://img.shields.io/badge/%E5%95%86%E5%BA%97%E7%BA%BF%E4%B8%8A%E7%89%88-v0.1.4%20%E5%B7%B2%E4%B8%8A%E7%BA%BF-16a34a?style=flat-square)](https://chromewebstore.google.com/detail/jchdohdejkkonpocnjipingjgagfeibn)
+[![Store Release](https://img.shields.io/badge/%E5%95%86%E5%BA%97%E7%BA%BF%E4%B8%8A%E7%89%88-v0.1.6%20%E5%B7%B2%E4%B8%8A%E7%BA%BF-16a34a?style=flat-square)](https://chromewebstore.google.com/detail/jchdohdejkkonpocnjipingjgagfeibn)
 
 **简体中文** · [English](#english-summary)
 
@@ -29,8 +29,8 @@
 
 推荐直接从官方扩展商店安装，装完即用，自动更新（无需配置任何 API Key）：
 
-- **Chrome 用户**：前往 [Chrome Web Store 安装 漫嵌 MangaInlay（v0.1.4）](https://chromewebstore.google.com/detail/jchdohdejkkonpocnjipingjgagfeibn)
-- **Edge 用户（国内免梯直装）**：前往 [Microsoft Edge Add-ons 安装 漫嵌 MangaInlay（v0.1.4）](https://microsoftedge.microsoft.com/addons/detail/iioeeclifijdikhefbihncbdngmlkmci)
+- **Chrome 用户**：前往 [Chrome Web Store 安装 漫嵌 MangaInlay（v0.1.6）](https://chromewebstore.google.com/detail/jchdohdejkkonpocnjipingjgagfeibn)
+- **Edge 用户（国内免梯直装）**：前往 [Microsoft Edge Add-ons 安装 漫嵌 MangaInlay（v0.1.6）](https://microsoftedge.microsoft.com/addons/detail/iioeeclifijdikhefbihncbdngmlkmci)
 - **Android 手机 / 平板（直装正式版 v0.1.1）**：[官网直链下载 APK](https://hub.guuguo.top/downloads/MangaInlay-Android-v0.1.1.apk) · [GitHub Releases（支持 Obtainium 追更）](https://github.com/guuguo/MangaInlay/releases/tag/android-v0.1.1) · [蓝奏云国内分流](https://wwbkk.lanzoub.com/iODKF4h6weqf)（密码 `5avz`） · [itch.io](https://guuguo.itch.io/mangainlay-android)
 - **产品官网 & 在线演示**：[https://hub.guuguo.top/mangainlay](https://hub.guuguo.top/mangainlay)
 
@@ -97,7 +97,7 @@ cd backend && npm test
 
 **MangaInlay** is an in-place Chrome & Edge extension that translates raw manga, manhwa, and long-strip webtoons directly inside their original speech bubbles without slapping opaque white boxes over artwork.
 
-- **Install**: [Chrome Web Store (v0.1.4)](https://chromewebstore.google.com/detail/jchdohdejkkonpocnjipingjgagfeibn) · [Edge Add-ons (v0.1.4)](https://microsoftedge.microsoft.com/addons/detail/iioeeclifijdikhefbihncbdngmlkmci) · [Homepage](https://hub.guuguo.top/mangainlay)
+- **Install**: [Chrome Web Store (v0.1.6)](https://chromewebstore.google.com/detail/jchdohdejkkonpocnjipingjgagfeibn) · [Edge Add-ons (v0.1.6)](https://microsoftedge.microsoft.com/addons/detail/iioeeclifijdikhefbihncbdngmlkmci) · [Homepage](https://hub.guuguo.top/mangainlay)
 - **Android App (v0.1.1)**: [Direct APK Download](https://hub.guuguo.top/downloads/MangaInlay-Android-v0.1.1.apk) · [GitHub Releases](https://github.com/guuguo/MangaInlay/releases/tag/android-v0.1.1) · [itch.io](https://guuguo.itch.io/mangainlay-android)
 - **Free Quota**: Free users get **30 slices/day** (~1.5 chapters) plus a **+30 Day-1 welcome bonus** (60 slices on Day 1), with 2-screen lookahead prefetching; safety-blocked panels never deduct quota.
 - **Credit Packs (Never Expire)**: ¥9.9 / 650 slices, ¥29.9 / 2000 slices, ¥79 / 5500 slices (CN), or $4.9 / 2000 slices globally.
